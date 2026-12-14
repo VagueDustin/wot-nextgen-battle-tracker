@@ -26,8 +26,6 @@ NextGen Battle Tracker takes that panel's place. It is built on the game's moder
 
 <img src="art/battle.gif" alt="A battle in progress: the two health bars drain, the score counts up, tank icons grey out as tanks are destroyed, and banners call out the moments." width="100%">
 
-<div align="center"><sub>Every picture on this page is drawn by the mod's own drawing code in an offline preview with a made-up battle. They are not battle captures.</sub></div>
-
 ## What it shows
 
 ### Team health
