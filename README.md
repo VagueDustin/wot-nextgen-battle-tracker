@@ -1,0 +1,248 @@
+<div align="center">
+
+<img src="art/cover.png" alt="NextGen Battle Tracker: an animated team health panel for World of Tanks. Two slanted health bars meet at a 5 to 5 score, a LEAD CHANGE banner sits under it, and each team's tanks are lined up below as class icons with their own small health bars." width="100%">
+
+# NextGen Battle Tracker for World of Tanks
+
+**An animated team health panel that shows the whole battle at a glance: both teams' health, the score, every tank by class with its own health bar, and a callout the moment the battle turns.**
+
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/NextGenBattleTracker-0.3.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/vaguedustin.nextgenbattletracker_0.3.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
+
+Version 0.3.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
+
+0.3.0 is the first public version, and an early one. Found a problem? Tell me.
+
+</div>
+
+---
+
+## The top of your screen, rebuilt
+
+The game's own panel at the top of the screen gives you two bars and a score. It tells you who is ahead. It does not tell you what is left on each side, or that the battle just turned.
+
+NextGen Battle Tracker takes that panel's place. It is built on the game's modern HTML interface, not Flash, and it replaces no game files. Everything on it moves for a reason: damage leaves a trail, a kill flips the score, a team in trouble starts to breathe, and the turning points get a banner you can read without looking away from your gun.
+
+<img src="art/battle.gif" alt="A battle in progress: the two health bars drain, the score counts up, tank icons grey out as tanks are destroyed, and banners call out the moments." width="100%">
+
+<div align="center"><sub>Every picture on this page is drawn by the mod's own drawing code in an offline preview with a made-up battle. They are not battle captures.</sub></div>
+
+## What it shows
+
+### Team health
+
+One slanted bar per team in ten segments, with the team's health as a number at the outer end. Damage leaves a white trail before the bar catches up. A team under a quarter of its health breathes, and sustained heavy damage sets the end of the bar burning. When one hit takes a large piece out of a team, an orange chip shows the amount.
+
+### The score
+
+Tanks destroyed by each team, on team colour blocks in the middle. Under it, a thin strip shows each team's share of all the health left, and a tab gives the difference as a number, pointing at the team in front.
+
+### Every tank, by class
+
+Under each team's bar, every tank in the battle as its class icon.
+
+<img src="art/panel.png" alt="The panel half way through a battle: live tanks in class colours with small health bars, destroyed tanks greyed out, dividers between the classes." width="100%">
+
+- **Coloured by class, not by team:** heavy red, medium yellow, light green, tank destroyer blue, artillery purple.
+- **Ordered** heavy, medium, light, tank destroyer, artillery, with a small divider between classes.
+- **A health bar under each live tank**, green when full, through yellow, down to red.
+- **Destroyed tanks greyed out**, so you can count what is left of each class in a glance.
+- **A white tick over your own tank** and a gold tick over your platoon mates.
+
+### Callouts
+
+A banner under the score for the moments worth a glance.
+
+| Callout | When |
+| --- | --- |
+| FIRST BLOOD | the first tank of the battle is destroyed |
+| KILL STREAK x2, x3... | one team destroys several tanks in a row |
+| LEAD CHANGE | the team with more health left changes |
+| COMEBACK | a team that was well behind takes the lead |
+| DECISIVE LEAD | one team pulls far ahead |
+| CRITICAL | a team drops under a quarter of its health |
+| LAST TANK | a team is down to one tank |
+| YOU ARE OUT | your own tank is destroyed |
+| PLATOON DOWN | a platoon mate is destroyed |
+| VICTORY, DEFEAT | a team is wiped out |
+
+The callouts are in English.
+
+---
+
+## In motion
+
+**The opening.** The panel builds itself at the start of the battle.
+
+<img src="art/intro.gif" alt="The panel assembling itself at the start of a battle." width="100%">
+
+**Kills.** The score flips, the icon greys out, and a streak gets its banner.
+
+<img src="art/kills.gif" alt="Several tanks destroyed in a row: the score counts up and a KILL STREAK banner appears." width="100%">
+
+**The lead changes hands.**
+
+<img src="art/lead-change.gif" alt="The lead passes from one team to the other and a LEAD CHANGE banner appears." width="100%">
+
+**The last tank, then the result.**
+
+<img src="art/victory.gif" alt="One team is down to its last tank, then it is destroyed and the VICTORY banner appears." width="100%">
+
+---
+
+## Settings
+
+A page in Aslain's Mod Menu, under NextGen Battle Tracker. Everything but the main switch applies at once, also in the middle of a battle. Without a Mod Menu the mod still works, with the defaults below.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| Enabled | on | The whole mod. Off: the game's own panel. Switching it back on takes effect from the next battle. |
+| Tank lineup | on | The row of class icons under each team's bar. |
+| Health bar under each tank | on | The small green to red bar under every live tank. |
+| Marks for my tank and platoon | on | The white and gold ticks. |
+| Team health numbers | on | The number at the outer end of each bar. |
+| Health difference | on | The tab under the score. |
+| Panel size | 100% | 70% to 150%, on top of the game's interface scale. |
+| Callouts | on | The banner under the score, the result included. |
+| Big hit numbers | on | The orange chip with the amount. |
+| Opening animation | on | The build at the start of a battle. |
+| Hide the game's mission tracker | on | The game's personal mission tracker sits in the same place. Off: it stays, on top of the panel. |
+| My own team colours | off | See below. |
+| My team, Enemy team | green, red | Any colour, from the menu's colour picker. |
+
+### Colours and the colour-blind setting
+
+With "My own team colours" off, the panel uses the game's team colours, and it follows the game's own colour-blind setting: turn that on in the game and the enemy team turns purple here as well.
+
+<img src="art/panel-colour-blind.png" alt="The panel with the game's colour-blind setting on: the enemy team is purple." width="100%">
+
+Turn "My own team colours" on and pick any two colours you like. They win over the colour-blind setting.
+
+<img src="art/panel-own-colours.png" alt="The panel with a blue team against an orange team." width="100%">
+
+The class colours and the tanks' green to red health bars stay the same either way.
+
+### Trim it down
+
+Every part can be switched off on its own. This is the panel without the lineup:
+
+<img src="art/panel-no-lineup.png" alt="The panel with only the two health bars and the score." width="100%">
+
+And it fits bigger battles. Full teams of fifteen, and thirty a side:
+
+<img src="art/panel-full-teams.png" alt="Fifteen tanks a side at the start of a battle." width="100%">
+<img src="art/panel-30.png" alt="Thirty tanks a side." width="100%">
+
+---
+
+## Install
+
+**The installer (one click).**
+
+1. Close the game.
+2. Download [`NextGenBattleTracker-0.3.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/NextGenBattleTracker-0.3.0-Setup.exe) and run it.
+3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
+
+The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
+
+**Or by hand.**
+
+1. Close the game.
+2. Download [`vaguedustin.nextgenbattletracker_0.3.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/vaguedustin.nextgenbattletracker_0.3.0.wotmod).
+3. Find your game folder:
+   - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
+   - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
+4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
+5. Delete any older `vaguedustin.nextgenbattletracker_*` file from that folder, so two versions don't load together.
+6. Start the game.
+
+```
+World of Tanks\na\
+  mods\
+    2.4.2.1\
+      vaguedustin.nextgenbattletracker_0.3.0.wotmod
+```
+
+> [!IMPORTANT]
+> Every game patch changes the version folder. After a patch, move the file into the new `mods\<version>\` folder, or run the installer again.
+
+### Using Aslain's Mod Manager?
+
+Aslain's Mod Manager does a clean install by default: every time you update or change your mods, it empties the `mods` folder first, which removes any mod it didn't install itself, this one included. The installer already handles this by copying the mod into `Aslain_custom_mods`.
+
+For a manual install, copy the same `.wotmod` file into `Aslain_custom_mods\mods\version\` in your game folder as well (the folder is really named `version`). The manager puts everything in that folder back at the end of each install.
+
+### Updates
+
+Once per game session, in the garage, the mod reads one small file from this page to see whether a newer version is out. If there is one, you get a single notice in the garage's notification centre. It never downloads or installs anything by itself, and it sends nothing about you.
+
+### Uninstall
+
+Run the installer again and press Uninstall, or delete the `vaguedustin.nextgenbattletracker_*.wotmod` file from `mods\<version>\` (and from `Aslain_custom_mods\mods\version\` if it is there). The game's own panel comes straight back. Nothing else was changed.
+
+---
+
+## When it steps aside
+
+A missing panel is worse than the stock one, so the mod hands the game's own panel back rather than leave a gap.
+
+- **It only takes over once it has drawn.** The game's panel is hidden after the new one has put its first frame on screen, never before.
+- **Battle types without the standard team panel.** If the battle has no panel of the kind it replaces, the mod does nothing in that battle.
+- **It follows the game.** It hides during battle loading and the kill cam, and with the rest of the interface when you switch that off.
+- **If something it depends on has changed**, after a game update or because of another mod, it stands down for the battle and gives the game's panel back.
+
+## Fair play
+
+The panel shows what the game already tells you: each team's health, who is alive, and each tank's class. Each tank's health comes from the same game data that feeds the game's own team totals and the health bars in its player lists.
+
+- No enemy positions, reload timers or aim points.
+- No information from outside the battle: no player statistics, no win chance.
+- No telemetry. The only network access is the update notice described above.
+
+It replaces no game files, and it never writes to your saved game settings.
+
+---
+
+## Compatibility
+
+- **Game version:** World of Tanks 2.4.2.1 (NA client tested). Other regions and Lesta are not tested.
+- **Other mods that replace the panel at the top of the screen** (team health or score panels): remove them first. I have not tested it alongside one.
+- **Mod Menu:** optional for the panel, needed for the settings page. Aslain's Mod Menu is the one I build for.
+- **Needs nothing else.** No other mod or library has to be installed.
+
+## What to expect from 0.3.0
+
+This is an early version, and I would rather say so than have you find out.
+
+- **Seen working in the game:** the panel itself, the tank lineup, and taking the place of the game's own panel.
+- **Built and covered by my offline tests, but not yet watched in a real battle:** the settings page beyond its first switches (the size slider and the colour pickers included), hiding the mission tracker, most of the callouts, and the update notice.
+- **Not in it yet:** base capture, tank names or tiers, and translations of the callouts.
+
+## FAQ
+
+**I still see the game's own panel.**
+Either the battle type has no panel the mod replaces (see [When it steps aside](#when-it-steps-aside)), or the file isn't in the folder the running game reads. Check that it's in the highest `mods\<version>\` folder of the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
+
+**Where did my personal mission tracker go?**
+The mod hides it, because it sits in the same place as the tank lineup. Your mission progress is still on the Tab screen. To have it back, switch off "Hide the game's mission tracker" on the settings page.
+
+**Can I have the old red and green back while using the colour-blind setting?**
+Yes. Turn on "My own team colours" and pick them.
+
+**It disappeared after I updated my mods.**
+Aslain's Mod Manager empties the `mods` folder on every install. See [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
+
+**How do I turn it off without uninstalling?**
+The Enabled switch at the top of the NextGen Battle Tracker page in the Mod Menu.
+
+---
+
+## Credits and license
+
+- NextGen Battle Tracker is © VagueDustin. **All rights reserved**: no redistribution or reuse without permission.
+- The numbers are set in Saira Condensed, under the SIL Open Font License. The licence text is packed in the mod beside the font.
+- *World of Tanks* is a trademark of Wargaming. This is an unofficial fan mod, not made, endorsed or supported by Wargaming.
+- Also from me: [NextGen Reticle](https://github.com/VagueDustin/wot-nextgen-reticle), my crosshair mod, and [Hollow Bell](https://github.com/VagueDustin/wot-hollow-bell) and [Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit), two crew voices that react to your battle.
+
+<div align="center"><sub>Provided by VagueDustin Enterprises™.</sub></div>
