@@ -9,6 +9,7 @@
 <a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/NextGenBattleTracker-0.3.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/vaguedustin.nextgenbattletracker_0.3.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
+<a href="https://wgmods.net/8365/"><img src="art/badges/wgmods.svg" alt="NextGen Battle Tracker on WGmods, Wargaming's official mod site"></a>
 
 Version 0.3.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
 
@@ -164,6 +165,10 @@ World of Tanks\na\
 
 > [!IMPORTANT]
 > Every game patch changes the version folder. After a patch, move the file into the new `mods\<version>\` folder, or run the installer again.
+
+### From WGmods
+
+NextGen Battle Tracker is approved on **[WGmods](https://wgmods.net/8365/)**, Wargaming's official mod site, so you can also get it there. New versions appear there after its review, so the newest one is always here first.
 
 ### Using Aslain's Mod Manager?
 
