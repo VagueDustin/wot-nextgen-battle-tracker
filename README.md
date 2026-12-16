@@ -4,16 +4,16 @@
 
 # NextGen Battle Tracker for World of Tanks
 
-**An animated team health panel that shows the whole battle at a glance: both teams' health, the score, every tank by class with its own health bar, your personal mission, and a callout the moment the battle turns.**
+**An animated team health panel that shows the whole battle at a glance: both teams' health, the score, every tank by class with its own health bar, base captures, your personal mission, and a callout the moment the battle turns.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.1/NextGenBattleTracker-0.4.1-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.1/vaguedustin.nextgenbattletracker_0.4.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/NextGenBattleTracker-1.0.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/vaguedustin.nextgenbattletracker_1.0.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 <a href="https://wgmods.net/8365/"><img src="art/badges/wgmods.svg" alt="NextGen Battle Tracker on WGmods, Wargaming's official mod site"></a>
 
-Version 0.4.1 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
+Version 1.0.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
 
-0.4.1 follows the game's colour-blind setting all the way down to each tank's health bar. 0.4.0 added your personal mission to the panel. It is an early version, and its new parts have not been played in a live battle yet. Found a problem? Tell me.
+1.0 draws base captures under the score, where they no longer cover your tank lineup, and your personal mission card has now been played in live battles. Found a problem? Tell me.
 
 </div>
 
@@ -80,6 +80,18 @@ The game's own mission tracker hangs over the top of the screen, right where the
 - **The mission's text is the game's own**, in your game's language. I checked every personal mission's condition names, and the longest English one fits.
 - The card shows only when the game itself would show its tracker: a personal mission is selected and it counts for the tank you are in.
 
+### Base capture
+
+The game's capture bar also hangs over the top of the screen, right on the tank lineup. While the panel is up, it hides that bar and shows each capture as a plate under the score, in the capturing team's colour.
+
+<img src="art/panel-capture.png" alt="A capture plate under the score in the enemy's red: two tanks in the circle at one end, 64% in the middle, 0:40 left at the other end, and a bar along its foot filling from the enemy's side." width="100%">
+
+- **How far along it is**, in big numbers, with a bar that fills from the capturing team's side.
+- **How many tanks are in the circle**, and the time left.
+- **Held up or done:** BLOCKED or STOPPED in grey when the capture is held up, CAPTURED when the base falls.
+- **Two at once:** when both bases are being taken, the two plates stack, the one further along on top.
+- Callouts and the mission card move down under the plates while a capture is on. The "Base capture in the panel" switch gives you the game's own bar back.
+
 ---
 
 ## In motion
@@ -117,6 +129,7 @@ A page in Aslain's Mod Menu, under NextGen Battle Tracker. Everything but the ma
 | Health difference | on | The tab under the score. |
 | Panel size | 100% | 70% to 150%, on top of the game's interface scale. |
 | Callouts | on | The banner under the score, the result included. |
+| Base capture in the panel | on | Captures as plates under the score. Off: the game's own capture bar, which sits on top of the lineup. |
 | Big hit numbers | on | The orange chip with the amount. |
 | Opening animation | on | The build at the start of a battle. |
 | Mission tracker | in the panel, while Alt is held | Your personal mission as a card under the score: while Alt is held, always, or on progress. Or the game's own tracker (which sits on top of the panel), or none. |
@@ -158,7 +171,7 @@ And it fits bigger battles. Full teams of fifteen, and thirty a side:
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenBattleTracker-0.4.1-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.1/NextGenBattleTracker-0.4.1-Setup.exe) and run it.
+2. Download [`NextGenBattleTracker-1.0.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/NextGenBattleTracker-1.0.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -166,7 +179,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenbattletracker_0.4.1.wotmod`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.1/vaguedustin.nextgenbattletracker_0.4.1.wotmod).
+2. Download [`vaguedustin.nextgenbattletracker_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/vaguedustin.nextgenbattletracker_1.0.0.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
@@ -178,7 +191,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.nextgenbattletracker_0.4.1.wotmod
+      vaguedustin.nextgenbattletracker_1.0.0.wotmod
 ```
 
 > [!IMPORTANT]
@@ -232,14 +245,14 @@ It replaces no game files, and it never writes to your saved game settings.
 - **Mod Menu:** optional for the panel, needed for the settings page. Aslain's Mod Menu is the one I build for.
 - **Needs nothing else.** No other mod or library has to be installed.
 
-## What to expect from 0.4.1
+## What to expect from 1.0.0
 
-This is an early version, and I would rather say so than have you find out.
+I would rather tell you what I have seen work than have you find out.
 
-- **Seen working in the game:** the panel itself, the tank lineup, taking the place of the game's own panel, the slimmer layout without the team health bars, the new team colours, and the callouts' new look.
-- **Built and covered by my offline tests, but not yet played in a live battle:** the mission card (holding Alt, the counts, the MISSION COMPLETE callout and its sound), the settings page beyond its first switches (the size slider and the colour pickers included), the colour-blind colours, most of the callouts, and the update notice.
-- **Being looked into:** a tester with the game's colour-blind setting on still saw red enemies in 0.4.0. I have not found the cause yet. 0.4.1 writes the colours it draws to the game's log (`python.log` or `game.log` in the game folder), so if it happens to you, send me that file.
-- **Not in it yet:** base capture, tank names or tiers, and translations of the callouts.
+- **Seen working in live battles:** the panel itself, the tank lineup, taking the place of the game's own panel, the slimmer layout without the team health bars, the team colours, the callouts, the mission card with each condition's count, and the base capture plate.
+- **Covered by my offline tests, but not yet seen in a battle:** the MISSION COMPLETE callout and its sound, a capture shown as BLOCKED, STOPPED or CAPTURED, two captures at once, the settings page beyond its first switches (the size slider and the colour pickers included), the colour-blind colours, and the update notice.
+- **Being looked into:** a tester with the game's colour-blind setting on still saw red enemies in 0.4.0. I have not found the cause yet. The mod writes the colours it draws to the game's log (`python.log` or `game.log` in the game folder), so if it happens to you, send me that file.
+- **Not in it yet:** tank names or tiers, and translations of the callouts.
 
 ## FAQ
 
