@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="art/cover.png" alt="NextGen Battle Tracker: an animated team health panel for World of Tanks. Two slanted health bars meet at a 5 to 5 score, a LEAD CHANGE banner sits under it, and each team's tanks are lined up below as class icons with their own small health bars." width="100%">
+<img src="art/cover.png" alt="NextGen Battle Tracker: an animated team health panel for World of Tanks. Three moments of the panel: a lead change, a kill streak and a victory, each with both teams' health bars, the score and the tanks of both teams as class icons." width="100%">
 
 # NextGen Battle Tracker for World of Tanks
 
@@ -13,7 +13,7 @@
 
 Version 1.0.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
 
-1.0 draws base captures under the score, where they no longer cover your tank lineup, and your personal mission card has now been played in live battles. Found a problem? Tell me.
+Found a problem? Tell me.
 
 </div>
 
@@ -27,9 +27,53 @@ NextGen Battle Tracker takes that panel's place. It is built on the game's moder
 
 <img src="art/battle.gif" alt="A battle in progress: the two health bars drain, the score counts up, tank icons grey out as tanks are destroyed, and banners call out the moments." width="100%">
 
+<table>
+<tr>
+<td width="50%"><img src="art/lead.jpg" alt="The lead changes hands: a LEAD CHANGE banner under the score, and an orange chip with the 1,176 health the enemy just lost." width="100%"></td>
+<td width="50%"><img src="art/capture.jpg" alt="My team capturing a base: a green plate under the score with two tanks in the circle, 64% and 0:40 left." width="100%"></td>
+</tr>
+<tr>
+<td width="50%"><img src="art/mission.jpg" alt="The personal mission card under the score: two conditions done with ticks, one still open." width="100%"></td>
+<td width="50%"><img src="art/victory.jpg" alt="The last enemy tank is destroyed: a large VICTORY banner with confetti over the panel." width="100%"></td>
+</tr>
+</table>
+
+## New in 1.0
+
+- **Base captures in the panel.** The game's capture bar hangs right on the tank lineup. The panel hides it and shows each capture as a plate under the score: how far along it is, how many tanks are in the circle, and the time left.
+- **Held up or done.** The plate says BLOCKED or STOPPED in grey when a capture is held up, and CAPTURED when the base falls. Two captures at once stack.
+- **Nothing overlaps.** Callouts and the mission card move down under the plates while a capture is on.
+- **A switch for it.** "Base capture in the panel" off gives you the game's own bar back.
+- **Played in live battles.** The mission card from 0.4.0 has now worked in real battles, with each condition's count. So has the capture plate.
+
+<details>
+<summary>Earlier versions</summary>
+
+#### New in 0.4.1
+
+- **Colour-blind all the way down.** With the game's colour-blind setting on, the red end of each tank's small health bar and a failed mission condition turn purple too, like the enemy team.
+- **Installs into the right folder.** The installer puts the mod in the mods folder your game actually loads, the one named for its version, also when a folder for the next version is already there.
+
+#### New in 0.4.0
+
+- **Your personal mission as a card under the score**, with every condition and its count.
+- **MISSION COMPLETE**: a callout and the game's own mission sound when every main condition is done.
+- **Team health bars switch.** Turn the long bars off and each team's lineup moves up beside the score.
+- **The game's own team colours.** The panel now uses exactly the green and red of the game's own panel.
+
+#### New in 0.3.0
+
+- **The first public version**: both teams' health, the score, every tank by class, the callouts, and a settings page with your own team colours.
+
+</details>
+
+---
+
 ## What it shows
 
 ### Team health
+
+<img src="art/panel.png" alt="The panel half way through a battle: both teams' segmented health bars with the numbers at the outer ends, the score in the middle, and every tank lined up below." width="100%">
 
 One slanted bar per team in ten segments, with the team's health as a number at the outer end. Damage leaves a white trail before the bar catches up. A team under a quarter of its health breathes, and sustained heavy damage sets the end of the bar burning. When one hit takes a large piece out of a team, an orange chip shows the amount.
 
@@ -39,9 +83,9 @@ Tanks destroyed by each team, on team colour blocks in the middle. Under it, a t
 
 ### Every tank, by class
 
-Under each team's bar, every tank in the battle as its class icon.
+<img src="art/panel-full-teams.png" alt="Fifteen tanks a side at the start of a battle, in class colours, with dividers between the classes." width="100%">
 
-<img src="art/panel.png" alt="The panel half way through a battle: live tanks in class colours with small health bars, destroyed tanks greyed out, dividers between the classes." width="100%">
+Under each team's bar, every tank in the battle as its class icon.
 
 - **Coloured by class, not by team:** heavy red, medium yellow, light green, tank destroyer blue, artillery purple.
 - **Ordered** heavy, medium, light, tank destroyer, artillery, with a small divider between classes.
@@ -50,6 +94,8 @@ Under each team's bar, every tank in the battle as its class icon.
 - **A white tick over your own tank** and a gold tick over your platoon mates.
 
 ### Callouts
+
+<img src="art/kills.gif" alt="Several tanks destroyed in a row: the score counts up and a KILL STREAK banner appears." width="100%">
 
 A banner under the score for the moments worth a glance.
 
@@ -71,9 +117,9 @@ The callouts are in English.
 
 ### Your personal mission
 
-The game's own mission tracker hangs over the top of the screen, right where the tank lineup is. The panel hides it and draws your mission itself: a card under the score with the mission's name and every condition with its count and a progress bar. Finished conditions get a tick, and a condition glows for a moment when its count moves.
-
 <img src="art/panel-mission.png" alt="The mission card under the score: the mission's name on a green header, then three conditions. Two have ticks and full counts, the third is still open." width="100%">
+
+The game's own mission tracker hangs over the top of the screen, right where the tank lineup is. The panel hides it and draws your mission itself: a card under the score with the mission's name and every condition with its count and a progress bar. Finished conditions get a tick, and a condition glows for a moment when its count moves.
 
 - **Out of your way by default:** the card shows while you hold Alt. It can also stay up all the time, or pop up for a few seconds whenever a count moves.
 - **A sound when the mission is done**, the game's own mission sound, with the MISSION COMPLETE callout. Both can be switched off.
@@ -82,9 +128,9 @@ The game's own mission tracker hangs over the top of the screen, right where the
 
 ### Base capture
 
-The game's capture bar also hangs over the top of the screen, right on the tank lineup. While the panel is up, it hides that bar and shows each capture as a plate under the score, in the capturing team's colour.
-
 <img src="art/panel-capture.png" alt="A capture plate under the score in the enemy's red: two tanks in the circle at one end, 64% in the middle, 0:40 left at the other end, and a bar along its foot filling from the enemy's side." width="100%">
+
+The game's capture bar also hangs over the top of the screen, right on the tank lineup. While the panel is up, it hides that bar and shows each capture as a plate under the score, in the capturing team's colour.
 
 - **How far along it is**, in big numbers, with a bar that fills from the capturing team's side.
 - **How many tanks are in the circle**, and the time left.
@@ -99,10 +145,6 @@ The game's capture bar also hangs over the top of the screen, right on the tank 
 **The opening.** The panel builds itself at the start of the battle.
 
 <img src="art/intro.gif" alt="The panel assembling itself at the start of a battle." width="100%">
-
-**Kills.** The score flips, the icon greys out, and a streak gets its banner.
-
-<img src="art/kills.gif" alt="Several tanks destroyed in a row: the score counts up and a KILL STREAK banner appears." width="100%">
 
 **The lead changes hands.**
 
@@ -159,9 +201,8 @@ And without the lineup:
 
 <img src="art/panel-no-lineup.png" alt="The panel with only the two health bars and the score." width="100%">
 
-And it fits bigger battles. Full teams of fifteen, and thirty a side:
+And it fits bigger battles, thirty a side:
 
-<img src="art/panel-full-teams.png" alt="Fifteen tanks a side at the start of a battle." width="100%">
 <img src="art/panel-30.png" alt="Thirty tanks a side." width="100%">
 
 ---
@@ -245,14 +286,14 @@ It replaces no game files, and it never writes to your saved game settings.
 - **Mod Menu:** optional for the panel, needed for the settings page. Aslain's Mod Menu is the one I build for.
 - **Needs nothing else.** No other mod or library has to be installed.
 
-## What to expect from 1.0.0
+## Tested
 
-I would rather tell you what I have seen work than have you find out.
-
-- **Seen working in live battles:** the panel itself, the tank lineup, taking the place of the game's own panel, the slimmer layout without the team health bars, the team colours, the callouts, the mission card with each condition's count, and the base capture plate.
+- **Played in live battles** on the NA client: the panel itself, the tank lineup, taking the place of the game's own panel, the slimmer layout without the team health bars, the team colours, the callouts, the mission card with each condition's count, and the base capture plate.
 - **Covered by my offline tests, but not yet seen in a battle:** the MISSION COMPLETE callout and its sound, a capture shown as BLOCKED, STOPPED or CAPTURED, two captures at once, the settings page beyond its first switches (the size slider and the colour pickers included), the colour-blind colours, and the update notice.
 - **Being looked into:** a tester with the game's colour-blind setting on still saw red enemies in 0.4.0. I have not found the cause yet. The mod writes the colours it draws to the game's log (`python.log` or `game.log` in the game folder), so if it happens to you, send me that file.
 - **Not in it yet:** tank names or tiers, and translations of the callouts.
+
+The battles behind the panel on this page are my own screenshots, softened. The fights on the panel are made up to show each part.
 
 ## FAQ
 
@@ -281,6 +322,6 @@ The Enabled switch at the top of the NextGen Battle Tracker page in the Mod Menu
 - NextGen Battle Tracker is © VagueDustin. **All rights reserved**: no redistribution or reuse without permission.
 - The numbers are set in Saira Condensed, under the SIL Open Font License. The licence text is packed in the mod beside the font.
 - *World of Tanks* is a trademark of Wargaming. This is an unofficial fan mod, not made, endorsed or supported by Wargaming.
-- Also from me: [NextGen Reticle](https://github.com/VagueDustin/wot-nextgen-reticle), my crosshair mod, and [Hollow Bell](https://github.com/VagueDustin/wot-hollow-bell) and [Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit), two crew voices that react to your battle.
+- Also from me: [NextGen Minimap](https://github.com/VagueDustin/wot-nextgen-minimap), my battle minimap, [NextGen Reticle](https://github.com/VagueDustin/wot-nextgen-reticle), my crosshair mod, and [Hollow Bell](https://github.com/VagueDustin/wot-hollow-bell) and [Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit), two crew voices that react to your battle.
 
 <div align="center"><sub>Provided by VagueDustin Enterprises™.</sub></div>
