@@ -4,16 +4,16 @@
 
 # NextGen Battle Tracker for World of Tanks
 
-**An animated team health panel that shows the whole battle at a glance: both teams' health, the score, every tank by class with its own health bar, and a callout the moment the battle turns.**
+**An animated team health panel that shows the whole battle at a glance: both teams' health, the score, every tank by class with its own health bar, your personal mission, and a callout the moment the battle turns.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/NextGenBattleTracker-0.3.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/vaguedustin.nextgenbattletracker_0.3.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.0/NextGenBattleTracker-0.4.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.0/vaguedustin.nextgenbattletracker_0.4.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 <a href="https://wgmods.net/8365/"><img src="art/badges/wgmods.svg" alt="NextGen Battle Tracker on WGmods, Wargaming's official mod site"></a>
 
-Version 0.3.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
+Version 0.4.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
 
-0.3.0 is the first public version, and an early one. Found a problem? Tell me.
+0.4.0 adds your personal mission to the panel. It is an early version, and its new parts have not been played in a live battle yet. Found a problem? Tell me.
 
 </div>
 
@@ -65,8 +65,20 @@ A banner under the score for the moments worth a glance.
 | YOU ARE OUT | your own tank is destroyed |
 | PLATOON DOWN | a platoon mate is destroyed |
 | VICTORY, DEFEAT | a team is wiped out |
+| MISSION COMPLETE | every main condition of your personal mission is done |
 
 The callouts are in English.
+
+### Your personal mission
+
+The game's own mission tracker hangs over the top of the screen, right where the tank lineup is. The panel hides it and draws your mission itself: a card under the score with the mission's name and every condition with its count and a progress bar. Finished conditions get a tick, and a condition glows for a moment when its count moves.
+
+<img src="art/panel-mission.png" alt="The mission card under the score: the mission's name on a green header, then three conditions. Two have ticks and full counts, the third is still open." width="100%">
+
+- **Out of your way by default:** the card shows while you hold Alt. It can also stay up all the time, or pop up for a few seconds whenever a count moves.
+- **A sound when the mission is done**, the game's own mission sound, with the MISSION COMPLETE callout. Both can be switched off.
+- **The mission's text is the game's own**, in your game's language. I checked every personal mission's condition names, and the longest English one fits.
+- The card shows only when the game itself would show its tracker: a personal mission is selected and it counts for the tank you are in.
 
 ---
 
@@ -97,6 +109,7 @@ A page in Aslain's Mod Menu, under NextGen Battle Tracker. Everything but the ma
 | Setting | Default | What it does |
 | --- | --- | --- |
 | Enabled | on | The whole mod. Off: the game's own panel. Switching it back on takes effect from the next battle. |
+| Team health bars | on | Each team's long health bar. Off: the bars go and the tank lineup moves up into their place. |
 | Tank lineup | on | The row of class icons under each team's bar. |
 | Health bar under each tank | on | The small green to red bar under every live tank. |
 | Marks for my tank and platoon | on | The white and gold ticks. |
@@ -106,13 +119,14 @@ A page in Aslain's Mod Menu, under NextGen Battle Tracker. Everything but the ma
 | Callouts | on | The banner under the score, the result included. |
 | Big hit numbers | on | The orange chip with the amount. |
 | Opening animation | on | The build at the start of a battle. |
-| Hide the game's mission tracker | on | The game's personal mission tracker sits in the same place. Off: it stays, on top of the panel. |
+| Mission tracker | in the panel, while Alt is held | Your personal mission as a card under the score: while Alt is held, always, or on progress. Or the game's own tracker (which sits on top of the panel), or none. |
+| Sound when a mission is complete | on | The game's own mission sound when every main condition is done. |
 | My own team colours | off | See below. |
-| My team, Enemy team | green, red | Any colour, from the menu's colour picker. |
+| My team, Enemy team | the game's green and red | Any colour, from the menu's colour picker. |
 
 ### Colours and the colour-blind setting
 
-With "My own team colours" off, the panel uses the game's team colours, and it follows the game's own colour-blind setting: turn that on in the game and the enemy team turns purple here as well.
+With "My own team colours" off, the panel uses the game's team colours, the same green and red as its own panel, and it follows the game's own colour-blind setting: turn that on in the game and the enemy team turns purple here as well.
 
 <img src="art/panel-colour-blind.png" alt="The panel with the game's colour-blind setting on: the enemy team is purple." width="100%">
 
@@ -124,7 +138,11 @@ The class colours and the tanks' green to red health bars stay the same either w
 
 ### Trim it down
 
-Every part can be switched off on its own. This is the panel without the lineup:
+Every part can be switched off on its own. Without the team health bars, the lineup moves up beside the score:
+
+<img src="art/panel-no-bars.png" alt="The panel without the long team health bars: each team's lineup sits right beside the score, with the health numbers at the outer ends." width="100%">
+
+And without the lineup:
 
 <img src="art/panel-no-lineup.png" alt="The panel with only the two health bars and the score." width="100%">
 
@@ -140,7 +158,7 @@ And it fits bigger battles. Full teams of fifteen, and thirty a side:
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenBattleTracker-0.3.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/NextGenBattleTracker-0.3.0-Setup.exe) and run it.
+2. Download [`NextGenBattleTracker-0.4.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.0/NextGenBattleTracker-0.4.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -148,7 +166,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenbattletracker_0.3.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.3.0/vaguedustin.nextgenbattletracker_0.3.0.wotmod).
+2. Download [`vaguedustin.nextgenbattletracker_0.4.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v0.4.0/vaguedustin.nextgenbattletracker_0.4.0.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
@@ -160,7 +178,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.nextgenbattletracker_0.3.0.wotmod
+      vaguedustin.nextgenbattletracker_0.4.0.wotmod
 ```
 
 > [!IMPORTANT]
@@ -214,12 +232,12 @@ It replaces no game files, and it never writes to your saved game settings.
 - **Mod Menu:** optional for the panel, needed for the settings page. Aslain's Mod Menu is the one I build for.
 - **Needs nothing else.** No other mod or library has to be installed.
 
-## What to expect from 0.3.0
+## What to expect from 0.4.0
 
 This is an early version, and I would rather say so than have you find out.
 
-- **Seen working in the game:** the panel itself, the tank lineup, and taking the place of the game's own panel.
-- **Built and covered by my offline tests, but not yet watched in a real battle:** the settings page beyond its first switches (the size slider and the colour pickers included), hiding the mission tracker, most of the callouts, and the update notice.
+- **Seen working in the game:** the panel itself, the tank lineup, taking the place of the game's own panel, the slimmer layout without the team health bars, the new team colours, and the callouts' new look.
+- **Built and covered by my offline tests, but not yet played in a live battle:** the mission card (holding Alt, the counts, the MISSION COMPLETE callout and its sound), the settings page beyond its first switches (the size slider and the colour pickers included), most of the callouts, and the update notice.
 - **Not in it yet:** base capture, tank names or tiers, and translations of the callouts.
 
 ## FAQ
@@ -228,7 +246,10 @@ This is an early version, and I would rather say so than have you find out.
 Either the battle type has no panel the mod replaces (see [When it steps aside](#when-it-steps-aside)), or the file isn't in the folder the running game reads. Check that it's in the highest `mods\<version>\` folder of the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
 
 **Where did my personal mission tracker go?**
-The mod hides it, because it sits in the same place as the tank lineup. Your mission progress is still on the Tab screen. To have it back, switch off "Hide the game's mission tracker" on the settings page.
+The mod hides it, because it sits in the same place as the tank lineup, and draws your mission itself: hold Alt to see it. To have it up all the time, or the game's own tracker back, change "Mission tracker" on the settings page.
+
+**I hold Alt and no mission shows.**
+The card shows only when the game would show its own tracker: a personal mission is selected, and it counts for the tank you are in. Check that in the garage first.
 
 **Can I have the old red and green back while using the colour-blind setting?**
 Yes. Turn on "My own team colours" and pick them.
