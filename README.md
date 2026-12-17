@@ -159,7 +159,7 @@ The game's capture bar also hangs over the top of the screen, right on the tank 
 
 ## Settings
 
-A page in Aslain's Mod Menu, under NextGen Battle Tracker. Everything but the main switch applies at once, also in the middle of a battle. Without a Mod Menu the mod still works, with the defaults below.
+A page in [Aslain's Mod Menu](https://github.com/Aslain/modmenu/releases/latest), under NextGen Battle Tracker. Everything but the main switch applies at once, also in the middle of a battle. Without a Mod Menu the mod still works, with the defaults below.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
@@ -284,7 +284,7 @@ It replaces no game files, and it never writes to your saved game settings.
 
 - **Game version:** World of Tanks 2.4.2.2 (NA client tested). Other regions and Lesta are not tested.
 - **Other mods that replace the panel at the top of the screen** (team health or score panels): remove them first. I have not tested it alongside one.
-- **Mod Menu:** optional for the panel, needed for the settings page. Aslain's Mod Menu is the one I build for.
+- **Mod Menu:** optional for the panel, needed for the settings page. Aslain's Mod Menu is the one I build for. You do not need Aslain's modpack for it: [download the menu](https://github.com/Aslain/modmenu/releases/latest) and the [OpenWG Gameface](https://gitlab.com/openwg/wot.gameface/-/releases) loader it runs on, and put both `.wotmod` files in your `mods/<game version>` folder. If you use his modpack, you may already have both.
 - **Needs nothing else.** No other mod or library has to be installed.
 
 ## Tested
