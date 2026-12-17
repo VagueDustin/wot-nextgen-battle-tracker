@@ -6,12 +6,12 @@
 
 **An animated team health panel that shows the whole battle at a glance: both teams' health, the score, every tank by class with its own health bar, base captures, your personal mission, and a callout the moment the battle turns.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/NextGenBattleTracker-1.0.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/vaguedustin.nextgenbattletracker_1.0.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.1/NextGenBattleTracker-1.0.1-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.1/vaguedustin.nextgenbattletracker_1.0.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 <a href="https://wgmods.net/8365/"><img src="art/badges/wgmods.svg" alt="NextGen Battle Tracker on WGmods, Wargaming's official mod site"></a>
 
-Version 1.0.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
+Version 1.0.1 · World of Tanks 2.4.2.2 · settings in Aslain's Mod Menu · free
 
 Found a problem? Tell me.
 
@@ -40,6 +40,7 @@ NextGen Battle Tracker takes that panel's place. It is built on the game's moder
 
 ## New in 1.0
 
+- **1.0.1:** updated for World of Tanks 2.4.2.2.
 - **Base captures in the panel.** The game's capture bar hangs right on the tank lineup. The panel hides it and shows each capture as a plate under the score: how far along it is, how many tanks are in the circle, and the time left.
 - **Held up or done.** The plate says BLOCKED or STOPPED in grey when a capture is held up, and CAPTURED when the base falls. Two captures at once stack.
 - **Nothing overlaps.** Callouts and the mission card move down under the plates while a capture is on.
@@ -212,7 +213,7 @@ And it fits bigger battles, thirty a side:
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenBattleTracker-1.0.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/NextGenBattleTracker-1.0.0-Setup.exe) and run it.
+2. Download [`NextGenBattleTracker-1.0.1-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.1/NextGenBattleTracker-1.0.1-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -220,19 +221,19 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenbattletracker_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.0/vaguedustin.nextgenbattletracker_1.0.0.wotmod).
+2. Download [`vaguedustin.nextgenbattletracker_1.0.1.wotmod`](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/download/v1.0.1/vaguedustin.nextgenbattletracker_1.0.1.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
-4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the folder that matches your game's version, even if there's a higher-numbered one (some mods make the next patch's folder early). To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.1`. If that folder isn't there, create it.
+4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.2\`. Use the folder that matches your game's version, even if there's a higher-numbered one (some mods make the next patch's folder early). To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.2`. If that folder isn't there, create it.
 5. Delete any older `vaguedustin.nextgenbattletracker_*` file from that folder, so two versions don't load together.
 6. Start the game.
 
 ```
 World of Tanks\na\
   mods\
-    2.4.2.1\
-      vaguedustin.nextgenbattletracker_1.0.0.wotmod
+    2.4.2.2\
+      vaguedustin.nextgenbattletracker_1.0.1.wotmod
 ```
 
 > [!IMPORTANT]
@@ -281,7 +282,7 @@ It replaces no game files, and it never writes to your saved game settings.
 
 ## Compatibility
 
-- **Game version:** World of Tanks 2.4.2.1 (NA client tested). Other regions and Lesta are not tested.
+- **Game version:** World of Tanks 2.4.2.2 (NA client tested). Other regions and Lesta are not tested.
 - **Other mods that replace the panel at the top of the screen** (team health or score panels): remove them first. I have not tested it alongside one.
 - **Mod Menu:** optional for the panel, needed for the settings page. Aslain's Mod Menu is the one I build for.
 - **Needs nothing else.** No other mod or library has to be installed.
